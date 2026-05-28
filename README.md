@@ -131,22 +131,7 @@ Le prototype a été testé sur :
 
 ---
 
-# Installation
 
-Cloner le projet :
-
-```bash
-git clone <repository_url>
-cd StockAgentic
-```
-
-Installer les dépendances :
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 # Exécution du projet
 
