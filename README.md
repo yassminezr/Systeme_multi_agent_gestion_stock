@@ -157,6 +157,13 @@ Les améliorations possibles incluent :
 * Amélioration de la scalabilité
 * Intégration avec un ERP
 
+#Contribution par membre du groupe
+Le projet a été réalisé en collaboration entre 4 membres :
+* Yassmine : Développement de l’Agent Moniteur (agent_moniteur.py)
+* Marwa : Développement de l’Agent Prévisionniste (agent_previsionniste.py)
+* Leila : Développement de l’Agent Décideur (agent_decideur.py) et de l’Agent Rapporteur (agent_rapporteur.py)
+* Chaymae : Conception et développement du dashboard Streamlit
+
 #
 
 #
