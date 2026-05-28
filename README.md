@@ -157,7 +157,7 @@ Les améliorations possibles incluent :
 * Amélioration de la scalabilité
 * Intégration avec un ERP
 
-#Contribution par membre du groupe
+# Contribution par membre du groupe
 Le projet a été réalisé en collaboration entre 4 membres :
 * Yassmine : Développement de l’Agent Moniteur (agent_moniteur.py)
 * Marwa : Développement de l’Agent Prévisionniste (agent_previsionniste.py)
