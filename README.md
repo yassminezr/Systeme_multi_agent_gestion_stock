@@ -159,9 +159,9 @@ Les améliorations possibles incluent :
 
 # Contribution par membre du groupe
 Le projet a été réalisé en collaboration entre 4 membres :
-* Yassmine : Développement de l’Agent Moniteur (agent_moniteur.py)
-* Marwa : Développement de l’Agent Prévisionniste (agent_previsionniste.py)
-* Leila : Développement de l’Agent Décideur (agent_decideur.py) et de l’Agent Rapporteur (agent_rapporteur.py)
+* Marwa : Développement de l’Agent Moniteur (agent_moniteur.py)
+* Yassmine : Développement de l’Agent Rapporteur (agent_rapporteur.py) 
+* Leila : Développement de l’Agent Décideur (agent_decideur.py) et de l’Agent Prévisionniste (agent_previsionniste.py)
 * Chaymae : Conception et développement du dashboard Streamlit
 
 #
